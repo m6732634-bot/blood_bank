@@ -1,4 +1,4 @@
-
+#ده ملف يربط جميع الملفات الاخري 
 import sqlite3
 from pathlib import Path
 DATABASE_DIR = Path(__file__).resolve().parent
