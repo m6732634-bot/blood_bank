@@ -1,19 +1,27 @@
 """Shared colors / fonts so every member's pages look the same.
-Palette follows the agreed design: navy sidebar, red accents, light background."""
+Colors were sampled from the team's dashboard screenshot (navy sidebar, red accent, light page)."""
 
-BG = "#F2F5FA"            # app background (very light blue-gray)
+BG = "#F3F6FB"            # page background
 CARD = "#FFFFFF"          # cards / forms
-TEXT = "#1B2A4A"          # main text (dark navy)
-MUTED = "#6B7A90"         # secondary text
-PRIMARY = "#D3202E"       # blood red (buttons, active items)
-PRIMARY_DARK = "#A8141F"  # pressed / hover red
-PRIMARY_LIGHT = "#FCE9EB" # soft red (selected rows, active tab)
-NAVY = "#14284B"          # sidebar / dark surfaces
-TEAL = "#19C7C0"
-BORDER = "#E3E8F0"
-GREEN = "#1E9E5A"
-ORANGE = "#F5A524"
-BLUE = "#2F6FED"
+TEXT = "#17324D"          # main text (same navy as the sidebar)
+MUTED = "#68727B"         # secondary text
+PRIMARY = "#C83E4D"       # red: active sidebar item, buttons, main accent
+PRIMARY_DARK = "#A8303E"  # pressed / hover red
+PRIMARY_LIGHT = "#F8E8EA" # soft red (selected rows, active tab, light buttons)
+NAVY = "#17324D"          # sidebar / dark buttons
+TEAL = "#21675D"          # green-teal (stat numbers, OK bars)
+BORDER = "#DDE3EA"
+GREEN = "#21675D"
+ORANGE = "#A57022"
+BLUE = "#2F6A9E"
+
+# --- sidebar colors (the person who owns main/sidebar uses these; don't hardcode colors in sidebar.py) ---
+SIDEBAR_BG = NAVY            # sidebar background
+SIDEBAR_TEXT = "#C9D3DE"     # normal item text
+SIDEBAR_HOVER = "#24456A"    # item under the mouse
+SIDEBAR_ACTIVE = PRIMARY     # open page item background
+SIDEBAR_ACTIVE_TEXT = "#FFFFFF"
+LOGO_ACCENT = "#FF7A88"      # the word BANK in the logo
 
 FONT = "Segoe UI"
 F_TITLE = (FONT, 18, "bold")
