@@ -21,7 +21,8 @@ from datetime import date, datetime, timedelta
 
 import theme as T
 
-ELIGIBILITY_DAYS = 56          # minimum days between two whole-blood donations (change if your team uses another rule)
+ELIGIBILITY_DAYS = 90
+          # minimum days between two whole-blood donations (change if your team uses another rule)
 BLOOD_TYPES = T.BLOOD_TYPES
 DATE_FMT = "%Y-%m-%d"
 
