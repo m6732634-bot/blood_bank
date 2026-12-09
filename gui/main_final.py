@@ -33,7 +33,7 @@ PAGES = {
     "Dashboard": ("dashboard_page", "DashboardPage"),
     "Donors":    ("donors_page",    "DonorsPage"),
     "Stock":     ("stock_page",     "StockPage"),
-    "Requests":  ("request_gui_new", "RequestFrame"),
+    "Requests":  ("request_gui", "RequestFrame"),
 }
 
 
